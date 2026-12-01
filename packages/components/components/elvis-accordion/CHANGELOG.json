@@ -3,6 +3,16 @@
   "name": "elvis-accordion",
   "content": [
     {
+      "date": "01.12.26",
+      "version": "3.3.2",
+      "changelog": [
+        {
+          "type": "patch",
+          "changes": ["Updated internal dependencies."]
+        }
+      ]
+    },
+    {
       "date": "23.02.26",
       "version": "3.3.1",
       "changelog": [
