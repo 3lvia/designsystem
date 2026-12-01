@@ -3,6 +3,16 @@
   "name": "elvis-stepper",
   "content": [
     {
+      "date": "01.12.26",
+      "version": "2.2.1",
+      "changelog": [
+        {
+          "type": "patch",
+          "changes": ["Updated internal dependencies."]
+        }
+      ]
+    },
+    {
       "date": "26.09.24",
       "version": "2.2.0",
       "changelog": [
