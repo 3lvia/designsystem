@@ -3,6 +3,16 @@
   "name": "elvis-dropdown",
   "content": [
     {
+      "date": "01.12.26",
+      "version": "9.6.2",
+      "changelog": [
+        {
+          "type": "patch",
+          "changes": ["Updated internal dependencies."]
+        }
+      ]
+    },
+    {
       "date": "14.10.26",
       "version": "9.6.1",
       "changelog": [
