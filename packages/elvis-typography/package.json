@@ -25,10 +25,10 @@
   ],
   "devDependencies": {
     "@types/gulp": "4.0.18",
-    "@types/node": "22.19.7",
+    "@types/node": "22.20.7",
     "gulp": "5.0.1",
     "ts-node": "10.9.2",
-    "tsup": "8.5.0",
-    "typescript": "5.8.2"
+    "tsup": "8.5.1",
+    "typescript": "5.9.3"
   }
 }
