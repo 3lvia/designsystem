@@ -3,6 +3,16 @@
   "name": "elvis-modal",
   "content": [
     {
+      "date": "01.12.26",
+      "version": "4.1.1",
+      "changelog": [
+        {
+          "type": "patch",
+          "changes": ["Updated internal dependencies."]
+        }
+      ]
+    },
+    {
       "date": "24.09.24",
       "version": "4.1.0",
       "changelog": [
