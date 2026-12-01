@@ -3,6 +3,16 @@
   "name": "elvis-toolbox",
   "content": [
     {
+      "date": "01.12.26",
+      "version": "12.2.2",
+      "changelog": [
+        {
+          "type": "patch",
+          "changes": ["Updated internal dependencies."]
+        }
+      ]
+    },
+    {
       "date": "12.10.26",
       "version": "12.2.1",
       "changelog": [
