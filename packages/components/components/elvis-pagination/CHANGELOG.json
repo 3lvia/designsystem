@@ -3,6 +3,16 @@
   "name": "elvis-pagination",
   "content": [
     {
+      "date": "01.12.26",
+      "version": "3.7.2",
+      "changelog": [
+        {
+          "type": "patch",
+          "changes": ["Updated internal dependencies."]
+        }
+      ]
+    },
+    {
       "date": "23.10.26",
       "version": "3.7.1",
       "changelog": [
