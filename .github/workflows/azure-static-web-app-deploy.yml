@@ -1,5 +1,8 @@
 name: Azure Static Web App Deploy
 
+# See https://github.com/Azure/static-web-apps/issues/162
+concurrency: azure-${{ github.event.pull_request.number || github.ref }}
+
 on:
   push:
     branches:
@@ -18,7 +21,8 @@ permissions:
 jobs:
   # Build and Deploys the Angular app to Azure Static Web Apps
   build_and_deploy_job:
-    if: github.event_name == 'push' || (github.event_name == 'pull_request' && github.event.action != 'closed')
+    if:
+      github.event_name == 'push' || (github.event_name == 'pull_request' && github.event.action != 'closed')
     runs-on: ubuntu-latest
     name: Build and Deploy Job
     steps:
@@ -32,12 +36,12 @@ jobs:
         with:
           azure_static_web_apps_api_token: ${{ secrets.AZURE_STATIC_WEB_APPS_API_TOKEN }}
           repo_token: ${{ secrets.GITHUB_TOKEN }} # Used for Github integrations (i.e. PR comments)
-          action: "upload"
+          action: 'upload'
           ###### Repository/Build Configurations - These values can be configured to match your app requirements. ######
           # For more information regarding Static Web App workflow configurations, please visit: https://aka.ms/swaworkflowconfig
-          app_location: "/" # App source code path
-          api_location: "" # Api source code path - optional
-          output_location: "packages/web/dist/elvia-designsystem/browser" # Built app content directory - optional
+          app_location: '/' # App source code path
+          api_location: '' # Api source code path - optional
+          output_location: 'packages/web/dist/elvia-designsystem/browser' # Built app content directory - optional
           skip_api_build: true # Set the value to true to skip building the API functions.
           ###### End of Repository/Build Configurations ######
 
@@ -52,4 +56,4 @@ jobs:
         uses: Azure/static-web-apps-deploy@1a947af9992250f3bc2e68ad0754c0b0c11566c9 # v1
         with:
           azure_static_web_apps_api_token: ${{ secrets.AZURE_STATIC_WEB_APPS_API_TOKEN }}
-          action: "close"
+          action: 'close'
