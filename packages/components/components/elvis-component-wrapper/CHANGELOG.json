@@ -3,6 +3,16 @@
   "name": "elvis-component-wrapper",
   "content": [
     {
+      "date": "01.12.26",
+      "version": "4.3.2",
+      "changelog": [
+        {
+          "type": "patch",
+          "changes": ["Updated internal dependencies."]
+        }
+      ]
+    },
+    {
       "date": "26.10.26",
       "version": "4.3.1",
       "changelog": [
