@@ -3,6 +3,16 @@
   "name": "elvis-badge",
   "content": [
     {
+      "date": "01.12.26",
+      "version": "2.3.1",
+      "changelog": [
+        {
+          "type": "patch",
+          "changes": ["Updated internal dependencies."]
+        }
+      ]
+    },
+    {
       "date": "18.09.24",
       "version": "2.3.0",
       "changelog": [
