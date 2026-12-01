@@ -3,6 +3,16 @@
   "name": "elvis-toast",
   "content": [
     {
+      "date": "01.12.26",
+      "version": "1.4.2",
+      "changelog": [
+        {
+          "type": "patch",
+          "changes": ["Updated internal dependencies."]
+        }
+      ]
+    },
+    {
       "date": "26.03.26",
       "version": "1.4.1",
       "changelog": [
