@@ -3,6 +3,16 @@
   "name": "elvis-segmented-control",
   "content": [
     {
+      "date": "01.12.26",
+      "version": "2.3.2",
+      "changelog": [
+        {
+          "type": "patch",
+          "changes": ["Updated internal dependencies."]
+        }
+      ]
+    },
+    {
       "date": "06.09.24",
       "version": "2.3.1",
       "changelog": [
