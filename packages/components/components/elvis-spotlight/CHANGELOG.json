@@ -3,6 +3,16 @@
   "name": "elvis-spotlight",
   "content": [
     {
+      "date": "01.12.26",
+      "version": "1.6.7",
+      "changelog": [
+        {
+          "type": "patch",
+          "changes": ["Updated internal dependencies."]
+        }
+      ]
+    },
+    {
       "date": "09.10.26",
       "version": "1.6.6",
       "changelog": [
