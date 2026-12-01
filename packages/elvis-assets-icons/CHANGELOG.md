@@ -1,5 +1,11 @@
 # Elvis-assets-icon
 
+## 3.16.1 (01.12.26)
+
+### Patch
+
+- Updated internal dependencies.
+
 ## 3.16.0 (08.10.25)
 
 ### New Feature
