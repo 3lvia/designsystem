@@ -3,6 +3,24 @@
   "name": "elvis",
   "content": [
     {
+      "version": "21.5.3",
+      "date": "December 3, 2026",
+      "changelog": [
+        {
+          "type": "bug_fix",
+          "changes": [
+            "Checkboxes and radio buttons now use <code>:user-invalid</code> for invalid styling after user interaction.",
+            "The border of the text field is now kept when the browser autofills it."
+          ],
+          "components": [
+            { "displayName": "Checkbox", "url": "https://design.elvia.io/components/checkbox" },
+            { "displayName": "Radio Button", "url": "https://design.elvia.io/components/radiobutton" },
+            { "displayName": "Text Field", "url": "https://design.elvia.io/components/input" }
+          ]
+        }
+      ]
+    },
+    {
       "version": "21.5.2",
       "date": "October 19, 2026",
       "changelog": [

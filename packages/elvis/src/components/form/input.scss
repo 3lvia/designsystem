@@ -55,6 +55,11 @@
     }
   }
 
+  > input:autofill {
+    border-radius: inherit;
+    box-shadow: inset 0 0 0 var(--border-width) var(--border-color);
+  }
+
   > .e-icon,
   > e-icon,
   > .e-input__icon {
@@ -186,7 +191,8 @@
     border: 2px solid transparent;
     animation: 1.7s eInputLoadingAnimation cubic-bezier(0.95, 0.05, 0.05, 0.95) infinite;
     background-clip: padding-box, border-box;
-    background-image: linear-gradient(var(--e-color-background-1), var(--e-color-background-1)),
+    background-image:
+      linear-gradient(var(--e-color-background-1), var(--e-color-background-1)),
       linear-gradient(
         var(--e-input---loading-angle),
         var(--e-color-brand-accent),
