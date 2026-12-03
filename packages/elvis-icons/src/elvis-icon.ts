@@ -19,6 +19,10 @@ export class ElvisIcon extends LitElement {
       line-height: 0;
     }
 
+    :host([hidden]) {
+      display: none;
+    }
+
     :host([size='xxs']) {
       --_icon-size: 8px;
     }
