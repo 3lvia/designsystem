@@ -3,6 +3,16 @@
   "name": "elvis-icons",
   "content": [
     {
+      "date": "03.12.26",
+      "version": "1.0.3",
+      "changelog": [
+        {
+          "type": "bug_fix",
+          "changes": ["Respect the hidden attribute on the icon host."]
+        }
+      ]
+    },
+    {
       "date": "13.01.25",
       "version": "1.0.2",
       "changelog": [
