@@ -25,8 +25,18 @@
   align-items: center;
   border-radius: 4px;
   background: var(--e-color-background-element-1);
-  box-shadow: inset 0 0 0 var(--border-width) var(--border-color);
   text-align: left;
+
+  // So browser's autofill background can't cover the border.
+  &::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    box-shadow: inset 0 0 0 var(--border-width) var(--border-color);
+    pointer-events: none;
+  }
+
   > input,
   > textarea {
     @include mixins.typography('text-option');
@@ -53,11 +63,6 @@
     @include placeholder() {
       color: var(--e-color-text-placeholder-1);
     }
-  }
-
-  > input:autofill {
-    border-radius: inherit;
-    box-shadow: inset 0 0 0 var(--border-width) var(--border-color);
   }
 
   > .e-icon,
