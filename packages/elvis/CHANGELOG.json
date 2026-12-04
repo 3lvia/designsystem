@@ -9,8 +9,8 @@
         {
           "type": "bug_fix",
           "changes": [
-            "Checkboxes and radio buttons now use <code>:user-invalid</code> for invalid styling after user interaction.",
-            "The border of the text field is now kept when the browser autofills it."
+            "Checkboxes and radio buttons now use <code>:user-invalid</code> for invalid styling.",
+            "The text field border is now drawn with the container's <code>::after</code> pseudo-element, so it stays visible when the browser autofills the input."
           ],
           "components": [
             { "displayName": "Checkbox", "url": "https://design.elvia.io/components/checkbox" },
