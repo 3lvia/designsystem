@@ -112,7 +112,6 @@
     --border-color: var(--e-color-signal-danger);
   }
 
-  //duplication needed as unsupported browsers fail to read the :user-invalid selector
   &:has(input:user-invalid),
   &:has(textarea:user-invalid) {
     --border-width: 2px;
