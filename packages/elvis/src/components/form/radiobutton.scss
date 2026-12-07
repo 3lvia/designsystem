@@ -78,13 +78,13 @@ $radio-mark-border: 1px solid var(--e-color-border-1);
 
   input {
     @include helpers.hover() {
-      &:hover:not(:disabled):not(:invalid):not(:checked) ~ .e-radio__mark {
+      &:hover:not(:disabled):not(:user-invalid):not(:checked) ~ .e-radio__mark {
         background-color: var(--e-color-background-hover-1);
       }
     }
   }
 
-  &.e-radio---hover:not(:disabled):not(:invalid):not(:checked) .e-radio__mark {
+  &.e-radio---hover:not(:disabled):not(:user-invalid):not(:checked) .e-radio__mark {
     background-color: var(--e-color-background-hover-1);
   }
 
@@ -102,7 +102,7 @@ $radio-mark-border: 1px solid var(--e-color-border-1);
     @extend %radio-mark-disabled;
   }
 
-  input:invalid ~ .e-radio__mark,
+  input:user-invalid ~ .e-radio__mark,
   &.e-radio---invalid .e-radio__mark {
     @extend %radio-mark-invalid;
   }

@@ -54,7 +54,7 @@ $checkbox-mark-border-checked: 1px solid var(--e-checkbox-border-checked-color);
 
   input {
     @include helpers.hover() {
-      &:hover:not(:disabled):not(:invalid) ~ .e-checkbox__mark {
+      &:hover:not(:disabled):not(:user-invalid) ~ .e-checkbox__mark {
         background-color: var(--e-color-background-hover-1);
       }
     }
@@ -80,7 +80,7 @@ $checkbox-mark-border-checked: 1px solid var(--e-checkbox-border-checked-color);
     @include outline.e-outline();
   }
 
-  &.e-checkbox---hover:not(:disabled):not(:invalid) .e-checkbox__mark {
+  &.e-checkbox---hover:not(:disabled):not(:user-invalid) .e-checkbox__mark {
     background-color: var(--e-color-background-hover-1);
   }
 
@@ -99,7 +99,7 @@ $checkbox-mark-border-checked: 1px solid var(--e-checkbox-border-checked-color);
     @extend %checkbox-mark-disabled;
   }
 
-  input:invalid ~ .e-checkbox__mark,
+  input:user-invalid ~ .e-checkbox__mark,
   &.e-checkbox---invalid .e-checkbox__mark {
     @extend %checkbox-mark-invalid;
   }

@@ -68,7 +68,9 @@
       and so on) to the input to inform assistive tools of the current state.
     </app-component-subsection>
     <app-component-subsection sectionTitle="Validation">
-      Remember to add validation classes to help users understand what needs to be corrected.
+      Native constraint errors use <code>:user-invalid</code> styling after interaction. Keep
+      <code>required</code> on the input, and use <code>e-checkbox---invalid</code> for errors from
+      framework-only or server-side validation.
       <a class="e-link e-link--inline" [routerLink]="['/patterns/validations']">
         Read more about how the validation should happen
       </a>
